@@ -1,6 +1,6 @@
 /// 云端/本地档切换 tile：组 A 8 件齐备才亮「切换到本地模式」。
 ///
-/// 两处复用（设置页 + 模型管理页）；切本地双确认披露云功能停用与人脸不可用，
+/// 两处复用（设置页 + 模型管理页）；切本地双确认披露云功能停用与人脸模型需手动放置，
 /// 回云一次确认。UI 文案全中文。
 library;
 
@@ -168,7 +168,7 @@ class _ModeSwitchTileState extends State<ModeSwitchTile> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const Text(
-                '云端 OCR、视觉向量与助手等云端功能将停用；本地模式下人脸识别不可用。'
+                '云端 OCR、视觉向量与助手等云端功能将停用；本地模式下人脸识别需自行放好两份 fp16 模型文件（应用支持目录 models/egg2/face/），缺任一份则跳过人脸步骤。'
                 '两套数据相互独立，随时可切回云端模式。'
                 '云端档助手会把提问、历史、检索词、检索到的文字与库内名称发给模型。'),
             if (busyNote != null)

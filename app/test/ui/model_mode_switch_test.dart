@@ -117,7 +117,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('请再次确认'), findsOneWidget);
-    expect(find.textContaining('人脸识别不可用'), findsOneWidget);
+    expect(find.textContaining('需自行放好两份 fp16 模型文件'), findsOneWidget);
     expect(find.textContaining('云端档助手会把提问、历史、检索词、检索到的文字与库内名称发给模型'),
         findsOneWidget);
     expect(written, isEmpty, reason: '第二确认前不得落盘');
