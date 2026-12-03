@@ -1,0 +1,9 @@
+*.dart_tool
+.dart_tool/
+build/
+.gradle/
+.cxx/
+app/lib/core/config/app_secrets.dart
+app/android/local.properties
+*.keystore
+.idea/

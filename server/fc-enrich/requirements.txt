@@ -1,0 +1,13 @@
+# 版本策略（review MINOR unpinned-deps，2026-11-07 批）：安全区间（下限+上限），
+# 不盲钉 ==（部署重建时区间内取最新兼容版；钉死反而把未来安全更新挡在门外）。
+# 区间按实际用到的 API 推导：
+#   numpy  —— asarray/mean/stack/argsort/argmax/maximum/linalg.norm/load(npy v1)/
+#            float32：1.21 起全在，2.x 下全部兼容（未用 2.x 移除的旧别名）。
+#            <3.0：下个大版本兼容性未知。
+#   pillow —— Image.open/draft/convert/crop/save/LANCZOS + ImageOps.exif_transpose：
+#            exif_transpose 6.0+、LANCZOS 别名 10.x 仍在（10.0 只移除了
+#            ANTIALIAS）；<12.0：未验证 12 的 API 面缩小（下限+上限皆保守）。
+# Python 运行时上界沿用 face svc 结论（review MINOR[pyver]）：FC 控制台选
+# 3.10–3.12（1.26.4/10.4.0 等 cp313 无 wheel，3.13+ 首次 import 即炸）。
+numpy>=1.21,<3.0
+pillow>=8.0,<12.0

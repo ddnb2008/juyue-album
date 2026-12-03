@@ -1,0 +1,31 @@
+{
+  "shape": [
+    8,
+    768
+  ],
+  "dtype": "float32",
+  "order": "row-major (class index = kMainTagNames order)",
+  "normalization": "L2 per-row",
+  "sha256": "d4bbe04a94526459c0521519506cae59c499227a5b694070dedf55f2a1334b03",
+  "class_names": [
+    "截图录屏",
+    "文档票据",
+    "表情包梗图",
+    "美食",
+    "宠物",
+    "人物",
+    "风景建筑",
+    "其他"
+  ],
+  "prompts_per_class": {
+    "截图录屏": 4,
+    "文档票据": 5,
+    "表情包梗图": 4,
+    "美食": 5,
+    "宠物": 4,
+    "人物": 4,
+    "风景建筑": 5,
+    "其他": 3
+  },
+  "model": "onnx-community/embeddinggemma-2-ONNX（ModelScope）model_q4f16.onnx"
+}

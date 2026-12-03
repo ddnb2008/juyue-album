@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 全 App 仅走 HTTPS；调试明文端点请本地临时加 domain-config，提交前删除 -->
+</network-security-config>

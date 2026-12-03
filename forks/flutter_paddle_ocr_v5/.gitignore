@@ -1,0 +1,14 @@
+*.dart_tool
+.dart_tool/
+build/
+.gradle/
+.cxx/
+android/OpenCV*
+android/OnnxRuntime/
+android/cache/
+android/.cxx/
+android/build/
+android/android/
+*.bak-*
+*.keystore
+.idea/

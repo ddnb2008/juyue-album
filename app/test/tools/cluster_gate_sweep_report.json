@@ -1,0 +1,182 @@
+[
+  {
+    "gate": 0.84,
+    "minSize": 4,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.84,
+    "minSize": 6,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.84,
+    "minSize": 8,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.86,
+    "minSize": 4,
+    "nClusters": 10,
+    "singletonShare": 0.6,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 1
+    }
+  },
+  {
+    "gate": 0.86,
+    "minSize": 6,
+    "nClusters": 9,
+    "singletonShare": 0.5555555555555556,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.86,
+    "minSize": 8,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.88,
+    "minSize": 4,
+    "nClusters": 10,
+    "singletonShare": 0.6,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 1
+    }
+  },
+  {
+    "gate": 0.88,
+    "minSize": 6,
+    "nClusters": 9,
+    "singletonShare": 0.5555555555555556,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.88,
+    "minSize": 8,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.9,
+    "minSize": 4,
+    "nClusters": 10,
+    "singletonShare": 0.6,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 1
+    }
+  },
+  {
+    "gate": 0.9,
+    "minSize": 6,
+    "nClusters": 9,
+    "singletonShare": 0.5555555555555556,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.9,
+    "minSize": 8,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.92,
+    "minSize": 4,
+    "nClusters": 10,
+    "singletonShare": 0.6,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 1
+    }
+  },
+  {
+    "gate": 0.92,
+    "minSize": 6,
+    "nClusters": 9,
+    "singletonShare": 0.5555555555555556,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 1,
+      "s": 0,
+      "c": 0
+    }
+  },
+  {
+    "gate": 0.92,
+    "minSize": 8,
+    "nClusters": 8,
+    "singletonShare": 0.5,
+    "maxSize": 7,
+    "evictedPerDomain": {
+      "d": 0,
+      "s": 0,
+      "c": 0
+    }
+  }
+]

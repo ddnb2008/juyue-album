@@ -1,0 +1,8 @@
+# fc_cluster 依赖：纯 numpy，无额外包
+# 运行时：Python 3.10-3.12（FC 控制台现役，3.13+ 无 wheel）
+#
+# numpy 区间推导：
+# - 下界 1.21：起支持 float32 matmul 的完整 API（np.frombuffer dtype=np.float32 + reshape）
+# - 上界 <3.0：numpy 3.x 尚未发布，未知兼容性；现役 FC 装 1.26.4
+# - 无 numba/scipy/sklearn 等额外依赖（算法纯 numpy 向量化）
+numpy>=1.21,<3.0

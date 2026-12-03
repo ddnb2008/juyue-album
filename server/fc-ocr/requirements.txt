@@ -1,0 +1,5 @@
+# OCR function dependencies. Python 3.10-3.12 is required by the pinned wheels.
+numpy==1.26.4 ; python_version < "3.13"
+pillow==10.4.0 ; python_version < "3.13"
+onnxruntime==1.21.0 ; python_version < "3.13"
+shapely>=2.0,<3.0 ; python_version < "3.13"

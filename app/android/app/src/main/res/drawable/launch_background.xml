@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 冷启动启动窗口：浅色底 + 居中 App 图标（夜间深色底由 values-night/colors.xml 提供） -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_background" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/app_icon_512" />
+    </item>
+</layer-list>

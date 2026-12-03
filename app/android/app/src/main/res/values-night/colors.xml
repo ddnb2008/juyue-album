@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 冷启动启动窗口背景（夜间深色，与 NormalTheme 的 Theme.Black 过渡一致） -->
+    <color name="launch_background">#000000</color>
+</resources>

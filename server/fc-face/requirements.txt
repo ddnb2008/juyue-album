@@ -1,0 +1,6 @@
+# Python 版本上界：3.10–3.12（review MINOR[pyver]）。
+# numpy 1.26.4 / pillow 10.4.0 无 cp313 wheel——3.13+ 上 marker 会跳过安装、
+# 首次 import 即 ModuleNotFoundError。FC 控制台必须选 Python 3.10–3.12 运行时（见 server/README.md）。
+numpy==1.26.4 ; python_version < "3.13"
+pillow==10.4.0 ; python_version < "3.13"
+onnxruntime==1.21.0 ; python_version < "3.13"

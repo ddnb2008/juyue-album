@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 分享用 FileProvider 路径声明：
+     external-path=系统相册原图（MediaStore 实体）；cache-path=缩略图回退。 -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="media" path="."/>
+    <cache-path name="thumbs" path="."/>
+</paths>
